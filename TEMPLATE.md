@@ -7,5 +7,5 @@ the same Jekyll template used by https://refkxh.github.io/.
 - Imported: 2026-11-05
 - License: MIT, copyright Yi Ren; see `LICENSE`.
 - Upstream Sass, paper-box styling, responsive grid, and navigation scripts are retained; paper visuals also support videos using the same width and shadow.
-- Local adaptations: author/content/navigation, favicon, Hugging Face links, metadata,
+- Local adaptations: author/content/navigation, Hugging Face links, metadata,
   and optional Scholar loading.

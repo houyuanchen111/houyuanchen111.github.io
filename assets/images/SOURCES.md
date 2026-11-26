@@ -2,8 +2,6 @@
 
 Profile photo supplied by Houyuan Chen; research images downloaded from the following official repositories on 2026-11-05.
 
-The favicons (`../../favicon.ico`, `../favicon-16x16.png`, `../favicon-32x32.png`) and `../apple-touch-icon.png` are square thumbnails of the supplied `houyuan-chen.jpg` photo.
-
 | Local file | Original source |
 | --- | --- |
 | `houyuan-chen.jpg` | Photo supplied by Houyuan Chen in this conversation |
