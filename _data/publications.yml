@@ -20,13 +20,19 @@
 
 - title: "MTEdit: Packed Trajectories Beat Rollouts for Multi-Turn Image Editing"
   url: "https://arxiv.org/abs/2610.23751v2"
-  venue: "arXiv 2026"
+  venue: "ICLR 2027"
   image: "assets/images/mtedit.png"
   image_alt: "MTEdit overview comparing packed trajectory canvas generation with sequential rollout, dataset scale, and multi-turn editing results"
   authors: "<strong>Houyuan Chen<sup>*</sup></strong>, Fanzhou Wang<sup>*</sup>, Xiangyu Fan, Songlin Yang, Zhitao Yang, Lvmin Zhang, Pei Yang, Hao Zhao, Dahua Lin, Lei Yang, Anyi Rao"
   links:
     - label: "Paper"
       url: "https://arxiv.org/abs/2610.23751v2"
+    - label: "Project"
+      url: "https://houyuanchen111.github.io/mtedit.github.io/"
+    - label: "Dataset"
+      url: "https://huggingface.co/datasets/houyuanchen/MTEdit"
+    - label: "Code"
+      url: "https://github.com/houyuanchen111/MTEdit"
   summary: "MTEdit uses packed trajectory canvases to construct 500K multi-turn image editing trajectories, alongside MTEdit-Bench and Qwen-Image-MTEdit for evaluating and improving multi-turn editing."
 
 - title: "UniVidX: A Unified Multimodal Framework for Versatile Video Generation via Diffusion Priors"

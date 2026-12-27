@@ -17,6 +17,7 @@ My current research interests include **visual content creation, image and video
 # 🔥 News
 {: #news }
 
+- *2026*: 🎉 **1 paper** accepted to **ICLR 2027**!
 - *2026*: 🎉 **1 paper** accepted to **ECCV 2026**!
 - *2026*: 🎉 **2 papers** accepted to **SIGGRAPH 2026** (including **1 ACM TOG** paper)!
 - *2026*: 🎉 **1 paper** accepted to **CVPR 2026** as a **Highlight**!
